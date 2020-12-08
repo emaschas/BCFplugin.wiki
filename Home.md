@@ -24,4 +24,4 @@ The tree shows the Name of the file, the Topics and their Comments.<br/>
 Click on any line to see its details and the picture of the related viewpoint (if provided in the file).<br/>
 Double click on the picture to move the camera to that viewpoint.
 ## Append a BCF file
-Us the third button (Append File) to add the content of an additional file in the panel without remove the previous ones.
+Use the third button (Append File) to add the content of an additional file in the panel without remove the previous ones.
