@@ -1,5 +1,6 @@
 # Navisworks BCFplugin overview
 This developpement is a NAVISWORKS plugin that reads and displays the Topics and Comments of BCF files.
+In addition, the BCF topics can be exported as Navisworks viewpoints to make them accessible with Navisworks Freedom.
 ## Compatibility
 This plugin can be used with 
 - Navisworks Simulate 2021
@@ -15,13 +16,16 @@ It is available in English and French.<br/>
 4. Click on "Show BCF" (first button).
 # User manual
 ## Show the BCF panel
-Use the first button ("Show BCF") to show the BCF panel.<br/>
+Use the first button ("Show") to show the BCF panel.<br/>
 This panel can be docked on one of the sides of the Navisworks window by dragging it to the desired location.
 ## Load a BCF file
-Use the second button ("Load BCF") to load a BCF file in the panel.<br/>
+Use the second button ("Load") to load a BCF file in the panel.<br/>
 This will remove the previous data from the panel.<br/>
 The tree shows the Name of the file, the Topics and their Comments.<br/>
 Click on any line to see its details and the picture of the related viewpoint (if provided in the file).<br/>
 Double click on the picture to move the camera to that viewpoint.
 ## Append a BCF file
-Use the third button ("Append File") to add the content of an additional file in the panel without remove the previous ones.
+Use the third button ("Append") to add the content of an additional file in the panel without remove the previous ones.
+## Export as Navisworks Viewpoints
+Use the third button ("Export") to convert all the BCF topics into Navisworks Viewpoints.</br>
+You can the save the file in NWD format and share both the model and the topics with Navisworks Freedom users.
