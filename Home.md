@@ -15,11 +15,11 @@ It is available in English and French.
 
 <i>Translators are welcome !</i>
 
-## Screenshot :
+## Screenshot
 
 ![Screenshot](https://github.com/emaschas/BCFplugin/blob/main/Screenshot.png)
 
-# Installation :
+# Installation
 
 1. Download the .msi file from [Releases](https://github.com/emaschas/BCFplugin/releases).
 2. Double click on it.
