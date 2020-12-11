@@ -1,1 +1,29 @@
 If you want to translate the texts of the interface please proceed as follows:
+# Files location
+
+The plugin files are located in the following directory:
+
+>%appdata%\Autodesk Navisworks Manage 2021\Plugins\BCFplugin
+
+or
+
+>%appdata%\Autodesk Navisworks Simulate 2021\Plugins\BCFplugin
+
+(or both if you have both products installed...)
+
+# Step 1: create a language specific folder
+
+Create a copy of the `en-US` directory and rename it according to your language as follows :
+
+
+| en-US | English localization |
+| de-DE | German localization |
+| es-ES | Spanish localization |
+| fr-FR | French localization |
+| it-IT | Italian localization |
+| ja-JP | Japanese localization |
+| ko-KR | Korean localization |
+| pt-BR | Brazilian Portuguese localization |
+| ru-RU | Russian localization |
+| zh-CN | Simplified Chinese (PRC) localization |
+| zh-TW | Traditional Chinese (PRC) localization |
