@@ -1,0 +1,1 @@
+If you want to translate the texts of the interface please proceed as follows:
