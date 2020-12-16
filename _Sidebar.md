@@ -1,5 +1,10 @@
 # Summary
+
 ## [Documentation](https://github.com/emaschas/BCFplugin/wiki)
-### [Installation](https://github.com/emaschas/BCFplugin/wiki#instal)
+### [Navisworks BCFplugin overview](https://github.com/emaschas/BCFplugin/wiki#Navisworks-BCFplugin-overview)
+### [Installation](https://github.com/emaschas/BCFplugin/wiki#installation)
+### [User manual](https://github.com/emaschas/BCFplugin/wiki#User-manual)
+
 ## [Instructions for Translators](https://github.com/emaschas/BCFplugin/wiki/Instructions-for-Translators)
+
 ## [Documentation of the C# classes](https://emaschas.github.io/BCFplugin/)

@@ -1,6 +1,8 @@
 # Summary
 
-[Installation](https://github.com/emaschas/BCFplugin/wiki#installation-instal)
+[Navisworks BCFplugin overview](https://github.com/emaschas/BCFplugin/wiki#Navisworks-BCFplugin-overview)
+[Installation](https://github.com/emaschas/BCFplugin/wiki#installation)
+[User manual](https://github.com/emaschas/BCFplugin/wiki#User-manual)
 
 # Navisworks BCFplugin overview
 
@@ -19,18 +21,18 @@ It is available in English and French.
 
 <i>Translators are welcome !</i>
 
-## Screenshot {#screen}
+## Screenshot
 
 ![Screenshot](https://github.com/emaschas/BCFplugin/blob/main/Screenshot.png)
 
-# Installation {#instal}
+# Installation
 
 1. Download the .msi file from [Releases](https://github.com/emaschas/BCFplugin/releases).
 2. Double click on it.
 3. Start Navisworks Manage or Navisworks Simulate and select the "BCF" tab.
 4. Click on "Show" (first button).
 
-# User manual {#manual}
+# User manual
 
 ## Show the BCF panel
 
