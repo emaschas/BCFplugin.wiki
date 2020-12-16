@@ -9,4 +9,6 @@
 
 ### [Documentation of the C# classes](https://emaschas.github.io/BCFplugin/)
 
+### [Releases](https://github.com/emaschas/BCFplugin/releases)
+
 ### [Issues reporting](https://github.com/emaschas/BCFplugin/issues)
