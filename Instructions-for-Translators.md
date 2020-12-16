@@ -1,4 +1,11 @@
-If you want to translate the texts of the interface please proceed as follows:
+# Translations are welcome
+
+First, if you want to contribute to the translaltion, I want to thank you.
+
+I will be very grateful and happy to implement your work.
+
+So, if you want to translate the texts of the interface please proceed as follows:
+
 # Files location
 
 The plugin files are located in the following directory:
