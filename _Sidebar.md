@@ -8,3 +8,5 @@
 ### [Instructions for Translators](https://github.com/emaschas/BCFplugin/wiki/Instructions-for-Translators)
 
 ### [Documentation of the C# classes](https://emaschas.github.io/BCFplugin/)
+
+### [Issues reporting](https://github.com/emaschas/BCFplugin/issues)
