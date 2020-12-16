@@ -1,10 +1,14 @@
+# Summary
+
+[Installation](#Installation)
+
 # Navisworks BCFplugin overview
 
 This developpement is a NAVISWORKS plugin that reads and displays the Topics and Comments of BCF files.
 
 In addition, the BCF topics can be exported as Navisworks viewpoints to make them accessible with Navisworks Freedom.
 
-## Compatibility {#compat}
+## Compatibility
 
 This plugin can be used with :
 
