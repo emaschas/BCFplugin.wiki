@@ -4,7 +4,7 @@ This developpement is a NAVISWORKS plugin that reads and displays the Topics and
 
 In addition, the BCF topics can be exported as Navisworks viewpoints to make them accessible with Navisworks Freedom.
 
-## Compatibility
+## Compatibility {#compat}
 
 This plugin can be used with :
 
@@ -15,18 +15,18 @@ It is available in English and French.
 
 <i>Translators are welcome !</i>
 
-## Screenshot
+## Screenshot {#screen}
 
 ![Screenshot](https://github.com/emaschas/BCFplugin/blob/main/Screenshot.png)
 
-# Installation
+# Installation {#instal}
 
 1. Download the .msi file from [Releases](https://github.com/emaschas/BCFplugin/releases).
 2. Double click on it.
 3. Start Navisworks Manage or Navisworks Simulate and select the "BCF" tab.
 4. Click on "Show" (first button).
 
-# User manual
+# User manual {#manual}
 
 ## Show the BCF panel
 
