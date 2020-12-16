@@ -1,6 +1,6 @@
 # Summary
 
-[Installation](#Installation)
+[Installation](https://github.com/emaschas/BCFplugin/wiki#installation-instal)
 
 # Navisworks BCFplugin overview
 
