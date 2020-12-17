@@ -1,8 +1,21 @@
 # Summary
 
+- [BCF Files](https://github.com/emaschas/BCFplugin/wiki#BCF-Files)
 - [Navisworks BCFplugin overview](https://github.com/emaschas/BCFplugin/wiki#Navisworks-BCFplugin-overview)
 - [Installation](https://github.com/emaschas/BCFplugin/wiki#installation)
 - [User manual](https://github.com/emaschas/BCFplugin/wiki#User-manual)
+
+# BCF Files
+**BIM Collaboration Format** (BCF) allows different BIM applications to communicate model-based issues with each other by leveraging IFC models that have been previously shared among project collaborators.<br/>
+More specifically, BCF works by transferring XML formatted data, which is contextualized information about an issue or problem directly referencing a view, captured via PNG and IFC coordinates, and elements of a BIM, as referenced via their IFC GUIDs, from one application to another.<br/>
+BCF files contain the issues or problems (deisgnated as topics" but not the BIM model itself.
+
+## References
+__Description of BCF files and their usage :__<br/>
+<https://technical.buildingsmart.org/standards/bcf>
+
+__The BCF file schema is detailed in :__<br/>
+<https://github.com/buildingSMART/BCF-XML/tree/master/Documentation>
 
 # Navisworks BCFplugin overview
 
