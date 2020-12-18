@@ -30,9 +30,9 @@ This plugin can be used with :
 - Navisworks Simulate 2021
 - Navisworks Manage 2021
 
-It is available in English and French.
+**Warning:** Navisworks Freedom does not support plugins.
 
-<i>Translators are welcome !</i>
+It is available in English and French. <i>Translators are welcome !</i>
 
 ## Screenshot
 
