@@ -48,12 +48,13 @@ It is available in English and French. <i>Translators are welcome !</i>
 # User manual
 
 ## Show the BCF panel
-
+<img src="https://github.com/emaschas/BCFplugin/blob/main/Images/BCF.png" width='32' height='32'/>
 Use the first button ("Show") to show the BCF panel.<br/>
 This panel can be docked on one of the sides of the Navisworks window by dragging it to the desired location.
 
 ## Load a BCF file
 
+<img src="https://github.com/emaschas/BCFplugin/blob/main/Images/BCFload.png" width='32' height='32'/>
 Use the second button ("Load") to load a BCF file in the panel.<br/>
 This will remove the previous data from the panel.<br/>
 The tree shows the Name of the file, the Topics and their Comments.<br/>
@@ -62,9 +63,11 @@ Double click on the picture to move the camera to that viewpoint.
 
 ## Append a BCF file
 
+<img src="https://github.com/emaschas/BCFplugin/blob/main/Images/BCFappend.png" width='32' height='32'/>
 Use the third button ("Append") to add the content of an additional file in the panel without remove the previous ones.
 
 ## Export BCF Topics as Navisworks Viewpoints
 
+<img src="https://github.com/emaschas/BCFplugin/blob/main/Images/BCFexport.png" width='32' height='32'/>
 Use the fourth button ("Export") to convert all the BCF topics into Navisworks Viewpoints.<br/>
 You can then save the file in NWD format and share both the model and the topics with Navisworks Freedom users.
