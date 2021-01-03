@@ -66,5 +66,5 @@ Use the third button ("Append") to add the content of an additional file in the 
 
 ## Export BCF Topics as Navisworks Viewpoints
 
-Use the third button ("Export") to convert all the BCF topics into Navisworks Viewpoints.<br/>
+Use the fourth button ("Export") to convert all the BCF topics into Navisworks Viewpoints.<br/>
 You can then save the file in NWD format and share both the model and the topics with Navisworks Freedom users.
