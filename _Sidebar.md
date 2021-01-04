@@ -12,4 +12,6 @@
 
 ### [Releases](https://github.com/emaschas/BCFplugin/releases)
 
-### [Issues reporting](https://github.com/emaschas/BCFplugin/issues)
+- [Change Log](https://github.com/emaschas/BCFplugin/blob/main/ChangeLog.md)
+
+### [Reporting and Issue](https://github.com/emaschas/BCFplugin/issues)
